@@ -1,0 +1,25 @@
+
+docker pull MySQL
+
+docker run --name my-db -e MYSQL_ROOT_PASSWORD=root -p 3309:3309 -d mysql
+
+docker exec -it my-db mysql -u root -p
+
+show databases
+
+Control Z
+
+docker build -t myapp .
+
+docker run --name my-app --network host myapp
+
+docker exec -it my-db mysql -u root -p
+
+show databases;
+
+use mydatabase;
+
+Select * from users;
+
+Control Z
+
